@@ -1,0 +1,16 @@
+# ── Credenciales SMTP ─────────────────────────────────────────────
+SMTP_HOST=smtp.gmail.com
+SMTP_PORT=587
+EMAIL_USER=arespin23@gmail.com
+EMAIL_PASS=jzxm nxih quzq ktzc
+EMAIL_FROM=arespin23@gmail.com
+
+# ── Contenido del correo ──────────────────────────────────────────
+EMAIL_SUBJECT=Notificación importante
+EMAIL_BODY_FILE=body_template.txt
+
+# ── Oracle DB ─────────────────────────────────────────────────────
+ORA_USER=eurocop
+ORA_PASS=copLEGA2022
+ORA_DSN=host:1521/eucop
+ORA_SQL_FILE=query.sql

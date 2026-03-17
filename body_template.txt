@@ -1,0 +1,12 @@
+Estimado/a {nombre},
+
+Le informamos que el {fecha} se registró la siguiente operación en su cuenta:
+
+  Concepto : {concepto}
+  Monto    : {monto}
+  Estado   : {estado}
+
+Si tiene alguna duda, no dude en contactarnos.
+
+Saludos cordiales,
+El equipo de notificaciones
