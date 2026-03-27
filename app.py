@@ -3,6 +3,8 @@ import _cffi_backend
 import cryptography
 import oracledb
 
+
+
 start_date = None
 end_date = None
 
@@ -13,10 +15,10 @@ import getpass
 usuario = getpass.getuser()
 
 
-
-
 #Crea una función que pida por consola fecha de inicio y fin con formato DD/MM/YYYY
 def get_date_range():
+    
+
     """Crea un input que pida por consola si quieres ingresar el número profesional o no, si el usuario ingresa "si" se le pedirá que ingrese el número profesional, si el usuario ingresa "no" se le pedirá que ingrese la fecha de inicio y fin"""
     opcion = input("¿Desea ingresar el número profesional? (si/no): ")
     if opcion == "s" or opcion == "S" or opcion == "Si" or opcion == "SI":
